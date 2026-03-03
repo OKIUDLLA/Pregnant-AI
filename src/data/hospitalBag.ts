@@ -1,0 +1,66 @@
+export const hospitalBagItems = [
+  {
+    category: 'Dokumenty',
+    items: [
+      'Občanský průkaz',
+      'Průkaz pojištěnce',
+      'Těhotenský průkaz',
+      'Porodní plán (pokud máte)',
+      'Výsledky testů (GBS, krevní skupina)',
+    ],
+  },
+  {
+    category: 'Pro maminku – porod',
+    items: [
+      'Noční košile nebo velké tričko (rozepínací vepředu)',
+      'Ponožky (teplé)',
+      'Pantofle nebo žabky',
+      'Gumička nebo čelenka na vlasy',
+      'Balzám na rty',
+      'Svačina a nápoje pro partnera',
+      'Nabíječka na telefon',
+      'Reproduktor s hudbou (nepovinné)',
+    ],
+  },
+  {
+    category: 'Pro maminku – po porodu',
+    items: [
+      '2-3 noční košile (rozepínací pro kojení)',
+      'Pohodlné spodní prádlo (větší velikost)',
+      'Vložky po porodu (silné)',
+      'Podprsenka na kojení (2 ks)',
+      'Prsní vložky',
+      'Toaletní potřeby (kartáček, pasta, šampon, sprchový gel)',
+      'Ručník',
+      'Župan',
+      'Pohodlné oblečení na doma (na cestu domů)',
+      'Kniha nebo časopis',
+    ],
+  },
+  {
+    category: 'Pro miminko',
+    items: [
+      'Body (3-5 ks, velikost 56-62)',
+      'Dupačky nebo overaly (3-4 ks)',
+      'Čepička (2 ks)',
+      'Ponožky nebo capáčky (3 páry)',
+      'Zavinovačka nebo deka',
+      'Pleny pro novorozence (balení)',
+      'Vlhčené ubrousky (bez parfemace)',
+      'Autosedačka (na cestu domů)',
+      'Oblečení na cestu domů',
+    ],
+  },
+  {
+    category: 'Volitelné',
+    items: [
+      'Polštář na kojení',
+      'Svůj vlastní polštář',
+      'Fotoaparát nebo kamera',
+      'Dárek pro staršího sourozence',
+      'Lanolínový krém na bradavky',
+      'Mast proti stříhání (hojivá mast)',
+      'Aromaterapeutický olej (levandule)',
+    ],
+  },
+]
