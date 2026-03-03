@@ -116,10 +116,10 @@ export function CalendarPage() {
 
   return (
     <div className="space-y-4 pb-4">
-      <h2 className="text-xl font-bold text-gray-800">Kalendář</h2>
+      <h2 className="text-xl font-bold text-gray-800 dark:text-gray-100">Kalendář</h2>
 
       {/* Month navigator */}
-      <div className="bg-white rounded-xl p-4 shadow-sm border border-primary-100">
+      <div className="bg-white dark:bg-gray-800 rounded-xl p-4 shadow-sm border border-primary-100 dark:border-gray-700">
         <div className="flex items-center justify-between mb-4">
           <button
             onClick={() => setCurrentMonth(subMonths(currentMonth, 1))}
@@ -127,7 +127,7 @@ export function CalendarPage() {
           >
             <ChevronLeft className="w-5 h-5" />
           </button>
-          <h3 className="font-bold text-gray-800 capitalize">
+          <h3 className="font-bold text-gray-800 dark:text-gray-100 capitalize">
             {format(currentMonth, 'LLLL yyyy', { locale: cs })}
           </h3>
           <button
@@ -196,7 +196,7 @@ export function CalendarPage() {
           className="space-y-3"
         >
           <div className="flex items-center justify-between">
-            <h3 className="font-bold text-gray-800">
+            <h3 className="font-bold text-gray-800 dark:text-gray-100">
               {format(selectedDate, 'd. MMMM', { locale: cs })}
             </h3>
             <button
@@ -208,7 +208,7 @@ export function CalendarPage() {
           </div>
 
           {showAddForm && (
-            <div className="bg-white rounded-xl p-4 shadow-sm border border-primary-100 space-y-3">
+            <div className="bg-white dark:bg-gray-800 rounded-xl p-4 shadow-sm border border-primary-100 dark:border-gray-700 space-y-3">
               <input
                 type="text"
                 value={newEvent.title}
@@ -259,7 +259,7 @@ export function CalendarPage() {
           {selectedDateEvents.map((event) => (
             <div
               key={event.id}
-              className="bg-white rounded-xl p-4 shadow-sm border border-primary-100 flex items-start gap-3"
+              className="bg-white dark:bg-gray-800 rounded-xl p-4 shadow-sm border border-primary-100 dark:border-gray-700 flex items-start gap-3"
             >
               {typeIcon(event.type)}
               <div className="flex-1">

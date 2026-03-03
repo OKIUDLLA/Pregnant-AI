@@ -42,7 +42,7 @@ export function RecordsPage() {
 
   return (
     <div className="space-y-4 pb-4">
-      <h2 className="text-xl font-bold text-gray-800">Záznamy</h2>
+      <h2 className="text-xl font-bold text-gray-800 dark:text-gray-100 dark:text-gray-100">Záznamy</h2>
 
       {/* Tabs */}
       <div className="flex gap-1 overflow-x-auto pb-1">
@@ -53,7 +53,7 @@ export function RecordsPage() {
             className={`flex items-center gap-1.5 px-3 py-2 rounded-lg text-sm font-medium whitespace-nowrap transition-colors ${
               activeTab === id
                 ? 'bg-primary-500 text-white'
-                : 'bg-white text-gray-600 hover:bg-gray-50 border border-gray-100'
+                : 'bg-white dark:bg-gray-800 text-gray-600 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-700 border border-gray-100 dark:border-gray-700'
             }`}
           >
             <Icon className="w-4 h-4" />
@@ -110,9 +110,9 @@ function WeightTab() {
 
   return (
     <div className="space-y-4">
-      <div className="bg-white rounded-xl p-4 shadow-sm border border-primary-100">
+      <div className="bg-white dark:bg-gray-800 rounded-xl p-4 shadow-sm border border-primary-100 dark:border-gray-700">
         <div className="flex items-center justify-between mb-3">
-          <h3 className="font-bold text-gray-800">Váhový tracker</h3>
+          <h3 className="font-bold text-gray-800 dark:text-gray-100">Váhový tracker</h3>
           <button
             onClick={() => setShowForm(!showForm)}
             className="p-2 rounded-lg bg-primary-50 text-primary-500 hover:bg-primary-100 transition-colors"
@@ -142,7 +142,7 @@ function WeightTab() {
         )}
 
         {profile && (
-          <div className="text-sm text-gray-500 mb-3">
+          <div className="text-sm text-gray-500 dark:text-gray-400 mb-3">
             <p>Doporučený přírůstek: <span className="font-medium text-primary-600">{recMin} – {recMax} kg</span></p>
             <p className="text-xs">Výchozí váha: {profile.prePregnancyWeightKg} kg</p>
           </div>
@@ -165,7 +165,7 @@ function WeightTab() {
 
       {/* History */}
       {weights.length > 0 && (
-        <div className="bg-white rounded-xl p-4 shadow-sm border border-primary-100">
+        <div className="bg-white dark:bg-gray-800 rounded-xl p-4 shadow-sm border border-primary-100 dark:border-gray-700">
           <h4 className="font-medium text-gray-700 mb-2">Historie</h4>
           <div className="space-y-2 max-h-48 overflow-y-auto">
             {[...weights].reverse().map((w) => (
@@ -203,8 +203,8 @@ function MoodTab() {
 
   return (
     <div className="space-y-4">
-      <div className="bg-white rounded-xl p-4 shadow-sm border border-primary-100">
-        <h3 className="font-bold text-gray-800 mb-3">Jak se dnes cítíte?</h3>
+      <div className="bg-white dark:bg-gray-800 rounded-xl p-4 shadow-sm border border-primary-100 dark:border-gray-700">
+        <h3 className="font-bold text-gray-800 dark:text-gray-100 mb-3">Jak se dnes cítíte?</h3>
         <div className="flex justify-around mb-4">
           {MOODS.map(({ value, emoji, label }) => (
             <button
@@ -227,7 +227,7 @@ function MoodTab() {
       </div>
 
       {moods.length > 0 && (
-        <div className="bg-white rounded-xl p-4 shadow-sm border border-primary-100">
+        <div className="bg-white dark:bg-gray-800 rounded-xl p-4 shadow-sm border border-primary-100 dark:border-gray-700">
           <h4 className="font-medium text-gray-700 mb-2">Historie nálad</h4>
           <div className="space-y-2 max-h-64 overflow-y-auto">
             {[...moods].reverse().map((m) => (
@@ -271,8 +271,8 @@ function SymptomsTab() {
 
   return (
     <div className="space-y-4">
-      <div className="bg-white rounded-xl p-4 shadow-sm border border-primary-100">
-        <h3 className="font-bold text-gray-800 mb-3">Jaké máte příznaky?</h3>
+      <div className="bg-white dark:bg-gray-800 rounded-xl p-4 shadow-sm border border-primary-100 dark:border-gray-700">
+        <h3 className="font-bold text-gray-800 dark:text-gray-100 mb-3">Jaké máte příznaky?</h3>
         <div className="flex flex-wrap gap-2 mb-4">
           {COMMON_SYMPTOMS.map((symptom) => (
             <button
@@ -299,7 +299,7 @@ function SymptomsTab() {
       </div>
 
       {symptoms.length > 0 && (
-        <div className="bg-white rounded-xl p-4 shadow-sm border border-primary-100">
+        <div className="bg-white dark:bg-gray-800 rounded-xl p-4 shadow-sm border border-primary-100 dark:border-gray-700">
           <h4 className="font-medium text-gray-700 mb-2">Historie příznaků</h4>
           <div className="space-y-3 max-h-64 overflow-y-auto">
             {[...symptoms].reverse().map((s) => (
@@ -357,9 +357,9 @@ function KicksTab() {
 
   return (
     <div className="space-y-4">
-      <div className="bg-white rounded-xl p-4 shadow-sm border border-primary-100">
-        <h3 className="font-bold text-gray-800 mb-2">Počítadlo kopánků</h3>
-        <p className="text-sm text-gray-500 mb-4">
+      <div className="bg-white dark:bg-gray-800 rounded-xl p-4 shadow-sm border border-primary-100 dark:border-gray-700">
+        <h3 className="font-bold text-gray-800 dark:text-gray-100 mb-2">Počítadlo kopánků</h3>
+        <p className="text-sm text-gray-500 dark:text-gray-400 mb-4">
           Od 28. týdne je dobré sledovat pohyby miminka. Zdravé miminko by mělo udělat
           alespoň 10 pohybů za 2 hodiny.
         </p>
@@ -394,7 +394,7 @@ function KicksTab() {
       </div>
 
       {kickRecords.length > 0 && (
-        <div className="bg-white rounded-xl p-4 shadow-sm border border-primary-100">
+        <div className="bg-white dark:bg-gray-800 rounded-xl p-4 shadow-sm border border-primary-100 dark:border-gray-700">
           <h4 className="font-medium text-gray-700 mb-2">Historie</h4>
           <div className="space-y-2 max-h-48 overflow-y-auto">
             {[...kickRecords].reverse().map((k) => (
@@ -455,8 +455,8 @@ function ContractionsTab() {
 
   return (
     <div className="space-y-4">
-      <div className="bg-white rounded-xl p-4 shadow-sm border border-primary-100">
-        <h3 className="font-bold text-gray-800 mb-2">Časovač kontrakcí</h3>
+      <div className="bg-white dark:bg-gray-800 rounded-xl p-4 shadow-sm border border-primary-100 dark:border-gray-700">
+        <h3 className="font-bold text-gray-800 dark:text-gray-100 mb-2">Časovač kontrakcí</h3>
         <div className="bg-amber-50 border border-amber-100 rounded-lg p-3 mb-4">
           <p className="text-sm text-amber-700">
             <strong>Pravidlo 5-1-1:</strong> Jeďte do porodnice, když kontrakce přicházejí
@@ -559,9 +559,9 @@ function DoctorTab() {
 
   return (
     <div className="space-y-4">
-      <div className="bg-white rounded-xl p-4 shadow-sm border border-primary-100">
+      <div className="bg-white dark:bg-gray-800 rounded-xl p-4 shadow-sm border border-primary-100 dark:border-gray-700">
         <div className="flex items-center justify-between mb-3">
-          <h3 className="font-bold text-gray-800">Návštěvy lékaře</h3>
+          <h3 className="font-bold text-gray-800 dark:text-gray-100">Návštěvy lékaře</h3>
           <button
             onClick={() => setShowForm(!showForm)}
             className="p-2 rounded-lg bg-primary-50 text-primary-500 hover:bg-primary-100 transition-colors"
@@ -634,7 +634,7 @@ function DoctorTab() {
       {visits.length > 0 && (
         <div className="space-y-3">
           {[...visits].reverse().map((v) => (
-            <div key={v.id} className="bg-white rounded-xl p-4 shadow-sm border border-primary-100">
+            <div key={v.id} className="bg-white dark:bg-gray-800 rounded-xl p-4 shadow-sm border border-primary-100 dark:border-gray-700">
               <div className="flex items-center justify-between mb-2">
                 <span className={`px-2 py-0.5 rounded text-xs font-medium ${
                   v.type === 'ultrazvuk' ? 'bg-purple-100 text-purple-600' :

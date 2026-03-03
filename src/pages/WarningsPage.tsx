@@ -17,8 +17,8 @@ export function WarningsPage() {
 
   return (
     <div className="space-y-4 pb-4">
-      <h2 className="text-xl font-bold text-gray-800">Na co si dát pozor</h2>
-      <p className="text-sm text-gray-500">
+      <h2 className="text-xl font-bold text-gray-800 dark:text-gray-100">Na co si dát pozor</h2>
+      <p className="text-sm text-gray-500 dark:text-gray-400">
         {getTrimesterName(trimester)} · {currentWeek}. týden
       </p>
 
@@ -98,7 +98,7 @@ export function WarningsPage() {
             initial={{ opacity: 0, y: 5 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: i * 0.05 }}
-            className="bg-white rounded-xl p-4 shadow-sm border border-primary-100"
+            className="bg-white dark:bg-gray-800 rounded-xl p-4 shadow-sm border border-primary-100 dark:border-gray-700"
           >
             <div className="flex items-start gap-3">
               <div className={`w-8 h-8 rounded-lg flex items-center justify-center flex-shrink-0 ${

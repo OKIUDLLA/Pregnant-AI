@@ -69,7 +69,7 @@ export function AssistantPage() {
         content: response,
         timestamp: new Date().toISOString(),
       })
-    } catch (error) {
+    } catch {
       addMessage({
         id: generateId(),
         role: 'assistant',
@@ -91,7 +91,7 @@ export function AssistantPage() {
       {/* Header */}
       <div className="flex items-center justify-between mb-3">
         <div>
-          <h2 className="text-xl font-bold text-gray-800">AI Asistentka</h2>
+          <h2 className="text-xl font-bold text-gray-800 dark:text-gray-100">AI Asistentka</h2>
           <p className="text-xs text-gray-500">{currentWeek}. týden · {getTrimesterName(trimester)}</p>
         </div>
         <div className="flex gap-1">
@@ -118,10 +118,10 @@ export function AssistantPage() {
           initial={{ opacity: 0, height: 0 }}
           animate={{ opacity: 1, height: 'auto' }}
           exit={{ opacity: 0, height: 0 }}
-          className="bg-white rounded-xl p-4 shadow-sm border border-primary-100 mb-3"
+          className="bg-white dark:bg-gray-800 rounded-xl p-4 shadow-sm border border-primary-100 dark:border-gray-700 mb-3"
         >
           <div className="flex items-center justify-between mb-3">
-            <h3 className="font-bold text-gray-800">Nastavení AI</h3>
+            <h3 className="font-bold text-gray-800 dark:text-gray-100">Nastavení AI</h3>
             <button onClick={() => setShowSettings(false)}>
               <X className="w-4 h-4 text-gray-400" />
             </button>
